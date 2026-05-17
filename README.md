@@ -37,4 +37,4 @@ This project was developed as a DBMS microproject to understand database managem
 
 Author
 
-Neha Bharathan
+Neha A
